@@ -1,7 +1,7 @@
-# beRL_scripts
+# Slack
 
 ## ▼導入
-こちらは作成したAviutl用のスクリプトの配布ページです。[release](https://github.com/5PB-3-4/beRL_scripts/releases)の方からダウンロードしてください。`@berls`フォルダをscriptフォルダに入れてください。
+こちらは作成したAviutl用のスクリプトの配布ページです。[release](https://github.com/5PB-3-4/Slack/releases)の方からダウンロードしてください。`@berls`フォルダをscriptフォルダに入れてください。
 
 本スクリプトのご利用には以下が必要となります。
 - LuaJIT (lua51.dllをluajitのものに置き換えてください)
@@ -22,10 +22,10 @@
 
 ### 2024/07/12
 - メッシュ変形スクリプトと時間計測スクリプトを追加しました。
-- 以前のリポジトリは[old2](https://github.com/5PB-3-4/beRL_scripts/tree/old2)へ移行しました。
+- 以前のリポジトリは[old2](https://github.com/5PB-3-4/Slack/tree/old2)へ移行しました。
 
 ### 2024/01/06
-- 次回の更新では.dllファイルやanmファイルの配布場所を[Releases](https://github.com/5PB-3-4/beRL_scripts/releases)に変更し、mainのリポジトリで置かれているものは簡易説明やソースコードといたします。度重なる変更ですが、ご容赦ください。
+- 次回の更新では.dllファイルやanmファイルの配布場所を[Releases](https://github.com/5PB-3-4/Slack/releases)に変更し、mainのリポジトリで置かれているものは簡易説明やソースコードといたします。度重なる変更ですが、ご容赦ください。
 
 ### 2023/12/11
 - 過去のスクリプトを`@berls.anm`と`berls_func.lua`に集約しました。ただし、noiz_glitスクリプトについてはcolor_separate_pixelスクリプトのみの実装です。
