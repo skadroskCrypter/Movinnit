@@ -1,4 +1,4 @@
-# gion-gen
+# LibOptimization
 
 ## ▼導入
 こちらは作成したAviutl用のスクリプトの配布ページです。[release](https://github.com/5PB-3-4/Slack/releases)の方からダウンロードしてください。`@berls`フォルダをscriptフォルダに入れてください。
